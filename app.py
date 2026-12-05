@@ -5,6 +5,7 @@ from edgar import fetch_text, get_cik, latest_10k
 from agents import chunk_filing, build_context, argue, verify, judge, market_chunk
 
 CACHE = "cache"
+DEMO = "demo"
 os.makedirs(CACHE, exist_ok=True)
 
 POPULAR = ["AAPL", "MSFT", "NVDA", "GOOGL", "AMZN", "META", "TSLA", "AVGO", "NFLX", "AMD",
@@ -234,7 +235,8 @@ def check_ticker(tk):
 
 
 def ticker_input():
-    cached = sorted(f[:-5] for f in os.listdir(CACHE) if f.endswith(".json"))
+    cached = sorted({f[:-5] for d in (CACHE, DEMO) if os.path.isdir(d)
+                     for f in os.listdir(d) if f.endswith(".json")})
     options = POPULAR + [c for c in cached if c not in POPULAR]
     try:
         return st.selectbox("Ticker", options, index=None, accept_new_options=True,
@@ -298,9 +300,11 @@ else:
         say(f"Stock not available: \"{tk}\" doesn't look like a ticker symbol. Try something like AAPL.", err=True)
     else:
         path = os.path.join(CACHE, f"{tk}.json")
+        demo_path = os.path.join(DEMO, f"{tk}.json")
+        src = path if os.path.exists(path) else (demo_path if os.path.exists(demo_path) else None)
         try:
-            if os.path.exists(path):
-                with open(path, encoding="utf-8") as f:
+            if src:
+                with open(src, encoding="utf-8") as f:
                     out = json.load(f)
                 rail_ph.markdown(rail_html(5), unsafe_allow_html=True)
                 say("Loaded saved result.")

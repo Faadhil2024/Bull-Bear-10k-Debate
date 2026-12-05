@@ -1,0 +1,76 @@
+{
+ "bull": [
+  {
+   "claim": "Apple’s net sales surged 15% year‑over‑year, demonstrating robust demand across its product portfolio.",
+   "quote": "Total net sales $ 478,834 15 % $ 416,161 6 % $ 391,035",
+   "chunk_id": "AAPL-7-01",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "The Greater China segment posted a 28% sales increase, driven by strong iPhone and Mac demand.",
+   "quote": "Greater China 82,378 28 % 64,377 (4) % 66,952",
+   "chunk_id": "AAPL-7-01",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Apple introduced a slate of high‑margin new products in 2026, expanding its ecosystem and revenue streams.",
+   "quote": "First Quarter 2026: • 14‑inch MacBook Pro • iPad Pro • Apple Vision Pro",
+   "chunk_id": "AAPL-7-00",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Favorable foreign‑currency movements boosted European and Greater China sales, enhancing profitability.",
+   "quote": "The strength in foreign currencies relative to the U.S. dollar had a net favorable year‑over‑year impact on Europe net sales during 2026.",
+   "chunk_id": "AAPL-7-01",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  }
+ ],
+ "bear": [
+  {
+   "claim": "Supply constraints and rising component costs could erode margins and reduce demand for Apple’s products.",
+   "quote": "The Company is experiencing supply constraints and rising costs driven by industry-wide supply-demand imbalances for key components, including advanced semiconductors, memory and storage.",
+   "chunk_id": "AAPL-7-00",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Tariffs and trade measures pose a material adverse impact on Apple’s supply chain and gross margin.",
+   "quote": "Tariffs and other measures that are applied to the Company’s products or their components can have a material adverse impact on the Company’s business, results of operations and financial condition, including impacting the Company’s supply chain, the availability of rare earths and other raw materials and components, pricing and gross margin.",
+   "chunk_id": "AAPL-7-01",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Adverse macroeconomic conditions such as recession, high inflation and tighter credit could depress consumer spending on Apple’s high‑priced devices.",
+   "quote": "Adverse macroeconomic conditions, including slow growth or recession, high unemployment, inflation, tighter credit, higher interest rates, and currency fluctuations, can adversely impact consumer confidence and spending and materially adversely affect demand for the Company’s products and services.",
+   "chunk_id": "AAPL-1A-00",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Apple’s heavy reliance on overseas suppliers makes it vulnerable to geopolitical tensions and supply disruptions.",
+   "quote": "A significant majority of the Company’s manufacturing is performed in whole or in part by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam... an escalation of geopolitical tensions, conflict or instability... could result in significant disruptions.",
+   "chunk_id": "AAPL-1A-01",
+   "score": 80,
+   "status": "unverified",
+   "verified": false
+  }
+ ],
+ "verdict": {
+  "winner": "bull",
+  "bull_score": 8,
+  "bear_score": 7,
+  "reasoning": "All four bull claims are marked as exact and verified, providing strong, directly‑sourced evidence of sales growth, regional strength, new high‑margin products, and favorable currency impacts. The bear side has three exact, verified claims that highlight supply‑chain risks, tariff exposure, and macro‑economic headwinds, but one claim is unverified and thus discounted. Consequently, the bull side presents a slightly stronger evidentiary case."
+ }
+}

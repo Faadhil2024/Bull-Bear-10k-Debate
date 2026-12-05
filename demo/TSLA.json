@@ -1,0 +1,76 @@
+{
+ "bull": [
+  {
+   "claim": "Tesla’s massive production scale shows strong demand and operational capability.",
+   "quote": "In 2025, we produced approximately 1.66 million consumer vehicles and delivered approximately 1.64 million consumer vehicles.",
+   "chunk_id": "TSLA-7-00",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "The company’s balance sheet is robust, with a large cash pile to fund growth.",
+   "quote": "We ended 2025 with $44.06 billion in cash and cash equivalents and investments, representing an increase of $7.50 billion from the end of 2024.",
+   "chunk_id": "TSLA-7-01",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Tesla is rapidly expanding its energy storage business, adding significant gigawatt‑hours each year.",
+   "quote": "In 2025, we deployed 46.7 GWh of energy storage products.",
+   "chunk_id": "TSLA-7-00",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Operating cash flow remains strong, supporting ongoing investments and profitability.",
+   "quote": "Our cash flows provided by operating activities were $14.75 billion in 2025 compared to $14.92 billion in 2024, representing a decrease of $176 million.",
+   "chunk_id": "TSLA-7-01",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  }
+ ],
+ "bear": [
+  {
+   "claim": "Revenue decline signals weakening demand",
+   "quote": "In 2025, we recognized total revenues of $94.83 billion, representing a decrease of $2.86 billion compared to the prior year.",
+   "chunk_id": "TSLA-7-01",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Net income fell sharply, hurting profitability",
+   "quote": "In 2025, our net income attributable to common stockholders was $3.79 billion, representing a decrease of $3.30 billion compared to the prior year.",
+   "chunk_id": "TSLA-7-01",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Supplier reliability poses a major operational risk",
+   "quote": "Our suppliers may fail to deliver components according to schedules, prices, quality and volumes that are acceptable to us, or we may be unable to manage these components effectively.",
+   "chunk_id": "TSLA-1A-01",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Production ramp delays could derail growth plans",
+   "quote": "We may experience issues or delays in developing, launching and ramping the production of our products, services and features, or we may be unable to control our manufacturing costs.",
+   "chunk_id": "TSLA-1A-00",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  }
+ ],
+ "verdict": {
+  "winner": "draw",
+  "bull_score": 8,
+  "bear_score": 8,
+  "reasoning": "All presented claims are marked as exact and verified, giving each side strong evidence. The bull side highlights production volume, cash reserves, energy storage deployment, and operating cash flow, while the bear side points to revenue decline, falling net income, supplier risk, and production‑ramp risk. Since the quantity and verification level of evidence are symmetric, neither side demonstrates a clear advantage, resulting in a draw with equal scores."
+ }
+}

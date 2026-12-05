@@ -1,0 +1,76 @@
+{
+ "bull": [
+  {
+   "claim": "NVIDIA is positioned as a leading AI infrastructure provider reshaping all industries",
+   "quote": "NVIDIA is now a data center scale AI infrastructure company reshaping all industries.",
+   "chunk_id": "NVDA-7-00",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Fiscal 2026 revenue surged thanks to data‑center compute and networking AI platforms",
+   "quote": "Revenue growth in fiscal year 2026 was driven by data center compute and networking platforms for accelerated computing and AI solutions.",
+   "chunk_id": "NVDA-7-00",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "The company’s workforce is highly technical, with the majority holding advanced degrees",
+   "quote": "more than 80 percent have technical roles and more than half of the workforce hold an advanced degree.",
+   "chunk_id": "NVDA-1A-00",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "NVIDIA is committing massive capital to early‑stage AI startups and infrastructure",
+   "quote": "We invested $17.5 billion in private companies and infrastructure funds, primarily to support early‑stage startups.",
+   "chunk_id": "NVDA-7-01",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  }
+ ],
+ "bear": [
+  {
+   "claim": "Massive one‑time charge threatens earnings",
+   "quote": "we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations",
+   "chunk_id": "NVDA-7-01",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "New licensing adds costly tariff burden",
+   "quote": "any H200 shipped ... will be subject to a 25% tariff upon importation into the United States",
+   "chunk_id": "NVDA-7-01",
+   "score": 83,
+   "status": "unverified",
+   "verified": false
+  },
+  {
+   "claim": "Product transition complexity can delay shipments",
+   "quote": "The complexity of our product transitions and sophisticated system configurations has and may in the future cause delays in production",
+   "chunk_id": "NVDA-7-00",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  },
+  {
+   "claim": "Energy‑capacity expansion faces multi‑year regulatory hurdles",
+   "quote": "Expanding energy capacity to meet demand is a complex, multi-year process that involves significant regulatory, technical, and construction challenges",
+   "chunk_id": "NVDA-7-00",
+   "score": 100,
+   "status": "exact",
+   "verified": true
+  }
+ ],
+ "verdict": {
+  "winner": "bull",
+  "bull_score": 10,
+  "bear_score": 9,
+  "reasoning": "All bull claims are marked exact and verified, giving them full weight. Bear has three exact claims and one unverified claim, which reduces its overall evidence strength. After weighting and normalizing to a 0‑10 scale, the bull side scores 10 versus the bear's 9, making the bull argument the stronger."
+ }
+}

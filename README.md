@@ -7,7 +7,7 @@ Two LLM agents argue the bull and bear case for a US stock using only passages f
 ![Light mode](docs/screenshot-light.jpeg)
 ![Dark mode](docs/screenshot-dark.jpeg)
 
-**Live demo:** coming soon
+
 
 ## What it does
 1. Pulls the latest 10-K from SEC EDGAR and splits it into Risk Factors, MD&A and Financials.
